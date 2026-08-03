@@ -1,0 +1,9 @@
+NETFLIX RELEASE YEAR ANALYSIS SUMMARY
+==================================================
+
+Period: 1925 - 2021
+Peak Year: 2018 (1,144 titles)
+Total titles analyzed: 8,786
+Pre-2000 share: 6.0%
+Post-2000 share: 94.0%
+Movie/TV split (2015+): 64.7% / 35.3%
